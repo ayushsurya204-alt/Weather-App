@@ -1,0 +1,1 @@
+A simple and responsive Weather Application that provides real-time weather information for any city using a public weather API. The app displays temperature, weather conditions, humidity, and wind speed in a clean UI.
